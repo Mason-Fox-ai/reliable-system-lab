@@ -4,7 +4,7 @@ def log_system_start():
     # Получаем текущее время
     now = datetime.datetime.now()
     # Формируем строку сообщения
-    log_message = f"System started at [{now}]\n"
+    log_message = f"System started at [{now.strftime('%Y-%m-%d %H:%M:%S')}]\n"
     
     # Записываем в файл system.log (режим 'a' — дозапись)
     with open("system.log", "a") as log_file:
