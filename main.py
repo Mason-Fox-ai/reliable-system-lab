@@ -11,7 +11,8 @@ def log_system_start():
         log_file.write(log_message)
 
 def main():
-    log_system_start()
+    # Имитируем критическую ошибку (деление на ноль)
+    error_trigger = 1 / 0 
     print("System OK")
 
 if __name__ == "__main__":
